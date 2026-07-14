@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Memories 🖤</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="background"></div>
+
+
+<div class="gallery-container">
+
+<h1 class="gallery-title">
+Beautiful Memories ✨
+</h1>
+
+
+<div class="photo-box">
+
+<img id="photo" src="images1.jpg">
+
+</div>
+
+
+<p class="gallery-text">
+Some moments are always special 🖤
+</p>
+
+
+<button class="continue-btn" onclick="window.location.href='gift.html'">
+Continue ➜
+</button>
+
+
+</div>
+
+
+<script>
+
+let photos = [
+"images1.jpg",
+"images2.jpg",
+"images3.jpg"
+];
+
+
+let index = 0;
+
+let image = document.getElementById("photo");
+
+
+setInterval(()=>{
+
+image.style.opacity = "0";
+
+
+setTimeout(()=>{
+
+index++;
+
+if(index >= photos.length){
+
+index = 0;
+
+}
+
+image.src = photos[index];
+
+image.style.opacity = "1";
+
+
+},800);
+
+
+},3000);
+
+
+</script>
+
+
+</body>
+
+</html>

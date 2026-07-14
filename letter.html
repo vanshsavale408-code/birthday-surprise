@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Letter ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="letter-container">
+
+<div id="envelope" class="envelope" onclick="openLetter()">
+💌
+<h3>Open My Letter ❤️</h3>
+</div>
+
+<div id="letter" class="letter">
+
+<h2>Happy Birthday, Akshara! 🧿🥳</h2>
+
+<p>
+
+Kadhi kadhi kahi goshti bolta yet nahi,
+pan aaj evdhach sangaycha hota ki
+tu majhyasathi khup special ahes. 😌❤️‍🩹
+
+<br><br>
+
+Tujha hasna, tujha bolna ani tujha asna
+hech khup chhan vatta. 💖🌛🪐
+
+<br><br>
+
+Mi fakta evdhich prarthana karto ki
+tu nehmich anandi raha,
+tujhi sagli swapna purna hovot,
+ani ayushyat tula pratyek anand milo
+jyachi tu kharach hakdar ahes. 😭💗🌸
+
+<br><br>
+
+Kadhachit majhya feelings tujhya paryant
+kadhi pohachnar nahi,
+pan majhya shubhechha ani prarthana
+nehmich tujhya sobat astil . 🥺❤️‍🩹🧿
+
+<br><br>
+
+🎂 Happy Birthday! 🎉
+
+<br><br>
+
+Nehmich hasat raha,
+anandi raha,
+ani asach chamkat raha. ✨❤️
+
+</p>
+
+<button class="continue-btn"
+onclick="window.location.href='cake.html'">
+
+Continue ➜
+
+</button>
+
+</div>
+
+</div>
+
+<div id="hearts"></div>
+
+<script>
+
+function openLetter(){
+
+document.getElementById("envelope").style.display="none";
+
+document.getElementById("letter").style.display="block";
+
+for(let i=0;i<30;i++){
+
+let heart=document.createElement("div");
+
+heart.innerHTML="❤️";
+
+heart.className="heart";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=(3+Math.random()*3)+"s";
+
+document.getElementById("hearts").appendChild(heart);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

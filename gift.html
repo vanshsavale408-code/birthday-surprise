@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gift For You</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="gift-container">
+
+<h1 class="gallery-title">
+A Special Gift For You 🎁
+</h1>
+
+<div class="gift-box" onclick="openGift()">
+🎁
+</div>
+
+<p id="gift-message">
+Touch the Gift...
+</p>
+
+<button id="letterBtn" class="continue-btn" onclick="window.location.href='letter.html'" style="display:none;">
+💌 Open My Letter ❤️
+</button>
+
+</div>
+
+<script>
+
+function openGift(){
+
+document.querySelector(".gift-box").innerHTML="💖";
+
+document.getElementById("gift-message").innerHTML="This gift is only for you... ✨";
+
+document.getElementById("letterBtn").style.display="inline-block";
+
+}
+
+</script>
+
+</body>
+</html>

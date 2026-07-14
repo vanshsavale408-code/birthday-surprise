@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Cake</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="cake-container">
+
+<h1 class="gallery-title">
+Make A Wish 🎂
+</h1>
+
+<div id="cake" class="cake" onclick="blowCandles()">
+🎂
+</div>
+
+<p id="cakeText">
+Tap the Cake to Blow the Candles 🕯️
+</p>
+
+<button id="finalBtn" class="continue-btn"
+onclick="window.location.href='final.html'"
+style="display:none;">
+Final Surprise ➜
+</button>
+
+</div>
+
+<script>
+
+function blowCandles(){
+
+document.getElementById("cake").innerHTML="🍰";
+
+document.getElementById("cakeText").innerHTML=
+"✨ Happy Birthday Akshara! ✨";
+
+document.getElementById("finalBtn").style.display="inline-block";
+
+}
+
+</script>
+
+</body>
+</html>
